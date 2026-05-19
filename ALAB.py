@@ -1,0 +1,6 @@
+print("Hello, World!")
+print("Welcome to Python programming.")
+print("what is your name?") 
+name = input()
+print("Hello, " + name + "!")
+print("Glad to have you learning python.")
